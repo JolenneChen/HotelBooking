@@ -21,7 +21,7 @@ export interface Hotel{
     review_score?:string;
     review_nr?:number;
     review_score_word?:string;
-    min_total_prize?: number;
+    min_total_price?: number;
     currencycode?:string;
     url?:string;
     accommodation_type_name?:string;

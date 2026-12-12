@@ -14,12 +14,12 @@ export default function Page() {
     e.preventDefault();
     if (!Name.trim() || !CheckIn|| !CheckOut) return;
     const params = new URLSearchParams({
-      Name: Name.trim(),
-      CheckIn,
-      CheckOut,
-      Adults
-  });
-  router.push(`/search?${params.toString()}`);
+      name: Name.trim(),
+      checkin: CheckIn,
+      checkout: CheckOut,
+      adults: Adults
+    });
+    router.push(`/search?${params.toString()}`);
   }
 
 
@@ -56,6 +56,7 @@ export default function Page() {
       </div>
       <h1 className="text-black text-2xl pt-12">Popular Destinations</h1>
       <p className="text-black text-xl">Start with a city and compare available rooms in seconds.</p>
+      
       <div className="flex-row h-[30%] w-full justify-center mx-auto flex gap-12 text-black py-10">
         <div className="h-30 border-2 border-black rounded-lg p-2 w-full">
           image

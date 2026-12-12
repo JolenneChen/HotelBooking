@@ -46,5 +46,5 @@ export async function searchHotel(params: {
     url.searchParams.set("units", "metric");
 
     const data = await get<{ result?: Hotel[] }>(url.toString(), "Gagal mencari hotel");
-    return data.result ?? [];
+    return (data.result ?? [])
 }
