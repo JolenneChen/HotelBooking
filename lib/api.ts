@@ -46,5 +46,23 @@ export async function searchHotel(params: {
     url.searchParams.set("units", "metric");
 
     const data = await get<{ result?: Hotel[] }>(url.toString(), "Gagal mencari hotel");
-    return (data.result ?? [])
+    return (data.result ?? []).filter(
+        (item) =>
+            item.hotel_id != undefined && item.hotel_name != undefined && item.type === "property_card"
+    )
+
+
+}
+
+export async function GetHotelDetail(
+    hotelId : string,
+
+): Promise<HotelDetails> {
+    {
+        return get <HotelDetails>(
+            `https://${HOST}/v1/hotels/data?hotel_id=${encodeURIComponent(hotelId)}&locale=en-gb`,
+            "gagal ambil detail hotel"
+        )
+
+    }
 }
