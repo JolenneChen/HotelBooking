@@ -2,6 +2,7 @@ import Image from 'next/image'
 import React from 'react'
 import { Hotel } from '@/lib/types'
 import {searchHotel,searchlocations} from '@/lib/api'
+import Link from 'next/link'
 
 type SearchPageProps = {
   searchParams: Promise<{
@@ -39,9 +40,9 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
     } catch (error) {
     console.error("Error searching hotels:", error);
   }
-
+const dparams = new URLSearchParams({name,checkin,checkout,adults})
   return (
-    <div className='bg-white w-full h-full p-12 pt-24 '>
+    <div className='bg-white w-full h-screen p-12 pt-24 '>
       <form>
         <div className=" flex items-center max-w-1/3 h-12 bg-[#2b2a2a] rounded-lg p-4">
           <input type="text" placeholder="Search" className="w-full h-12 bg-[#2b2a2a] text-white rounded-lg p-4 focus:outline-none" />
@@ -58,7 +59,8 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           <p>{hotel.review_score} ratings</p>
           <div className="grid grid-cols-2 gap-4 max-w-[275px] text-black py-5">
             <h1 className="pt-4">${hotel.min_total_price}</h1>
-            <a href="#" className="ml-4 bg-black text-white p-4 rounded-3xl">See Details</a>
+            
+            <Link href={`/details/${hotel.hotel_id}?${dparams}&price=${hotel.min_total_price}`} className="ml-4 bg-black text-white p-4 rounded-3xl">See Details</Link>
           </div>
         </div>
       </div>
