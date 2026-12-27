@@ -1,0 +1,47 @@
+[
+  {
+    "hotelId": 53718,
+    "hotelName": "Novotel Paris Centre Tour Eiffel",
+    "hotelAddress": "61 Quai De Grenelle",
+    "guestName": "jojo",
+    "guestEmail": "ilhamjb321@gmail.com",
+    "guests": 2,
+    "checkin": "2027-01-03",
+    "checkout": "2027-01-04",
+    "nights": 1,
+    "totalPrice": 169.9,
+    "currency": "EUR",
+    "id": "HB-6C2DEA5A",
+    "createdAt": "2026-12-26T11:34:59.462Z"
+  },
+  {
+    "hotelId": 1,
+    "hotelName": "Test Hotel",
+    "hotelAddress": "Test Street",
+    "guestName": "Rani",
+    "guestEmail": "rani@example.com",
+    "guests": 2,
+    "checkin": "2027-02-01",
+    "checkout": "2027-02-03",
+    "nights": 2,
+    "totalPrice": 200,
+    "currency": "USD",
+    "id": "HB-9DC4E354",
+    "createdAt": "2026-12-27T11:14:27.768Z"
+  },
+  {
+    "hotelId": 2,
+    "hotelName": "Test Hotel",
+    "hotelAddress": "Test Street",
+    "guestName": "cleve",
+    "guestEmail": "cleve@example.com",
+    "guests": 2,
+    "checkin": "2027-02-01",
+    "checkout": "2027-02-03",
+    "nights": 2,
+    "totalPrice": 200,
+    "currency": "USD",
+    "id": "HB-11633DDA",
+    "createdAt": "2026-12-27T11:15:35.718Z"
+  }
+]

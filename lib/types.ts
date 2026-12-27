@@ -55,7 +55,7 @@ export interface Booking{
     checkin:string;
     checkout : string;
     nights: number;
-    totalPrize: number;
+    totalPrice: number;
     currency: string;
     createdAt:string;
 }
